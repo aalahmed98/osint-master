@@ -7,6 +7,7 @@ import (
 	"os/signal"
 	fname "osint/internal/fullname"
 	"osint/internal/ip"
+	takeover "osint/internal/takeover"
 	uname "osint/internal/username"
 	utils "osint/internal/utils"
 	"strings"
@@ -63,6 +64,8 @@ func main() {
 			uname.HandleUsername(input)
 		} else if flag == "-i" {
 			ip.HandleIP(input)
+		} else if flag == "-d" {
+			takeover.HandleTakeover(input)
 		}
 	}
 }
