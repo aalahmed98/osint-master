@@ -1,0 +1,4 @@
+- maybe make opening python files a helper function in utils
+- maybe make printing (-o flag) a helper function in util
+- handle a mix of lower and upper case letters?
+- all response requests in py files are 10s. maybe lower it to avoid being detected?
