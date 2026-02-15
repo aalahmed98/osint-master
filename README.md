@@ -1,4 +1,4 @@
-# OSINT-Master
+# OSINT-Master 
 
 A command-line Open Source Intelligence (OSINT) toolkit for gathering publicly available information. The project combines a **Go** core for CLI, networking, and orchestration with **Python** scripts for platform-specific lookups.
 
